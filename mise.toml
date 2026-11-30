@@ -13,7 +13,7 @@ tombi = "latest"
 typos = "latest"
 
 [tools.rust]
-version = "1.100.0"
+version = "1.100.1"
 components = "rust-analyzer"
 profile = "default"
 targets = "wasm32-unknown-unknown"
