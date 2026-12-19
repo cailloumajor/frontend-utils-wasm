@@ -32,6 +32,10 @@ args = ["lsp"]
 enable = true
 unstable = true
 
+[language-server.pkl-lsp]
+command = "pkl-lsp"
+args = ["--stdio"]
+
 [language-server.rust-analyzer.config]
 check.command = "clippy"
 imports.granularity.enforce = true

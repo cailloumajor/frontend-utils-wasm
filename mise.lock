@@ -309,6 +309,48 @@ url = "https://github.com/editorconfig-checker/editorconfig-checker/releases/dow
 url_api = "https://api.github.com/repos/editorconfig-checker/editorconfig-checker/releases/assets/574675794"
 provenance = "github-attestations"
 
+[[tools."github:caniko/pkl-lsp"]]
+version = "0.2.3"
+backend = "github:caniko/pkl-lsp"
+specifiers = ["latest"]
+unsupported_platforms = ["macos-x64"]
+
+[tools."github:caniko/pkl-lsp"."platforms.linux-arm64"]
+checksum = "sha256:8c3a419256e34550d2d0e20f9bf137605c733b1b072bccdd19e4ad59d31aff6a"
+checksum_source = "mise-versions"
+url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-0.2.3-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975584"
+
+[tools."github:caniko/pkl-lsp"."platforms.linux-arm64-musl"]
+checksum = "sha256:8c3a419256e34550d2d0e20f9bf137605c733b1b072bccdd19e4ad59d31aff6a"
+checksum_source = "mise-versions"
+url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-0.2.3-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975584"
+
+[tools."github:caniko/pkl-lsp"."platforms.linux-x64"]
+checksum = "sha256:26e8d7457573d61047bf7e826787d06b2cd16df13f047b21ad9e4fca429fc504"
+checksum_source = "mise-versions"
+url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-0.2.3-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975943"
+
+[tools."github:caniko/pkl-lsp"."platforms.linux-x64-musl"]
+checksum = "sha256:26e8d7457573d61047bf7e826787d06b2cd16df13f047b21ad9e4fca429fc504"
+checksum_source = "mise-versions"
+url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-0.2.3-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975943"
+
+[tools."github:caniko/pkl-lsp"."platforms.macos-arm64"]
+checksum = "sha256:4eb7f57bb6d35ebeed8f487f622b9bab2d86bbbf1fab6bb3ca77b11eceee757e"
+checksum_source = "mise-versions"
+url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-0.2.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975469"
+
+[tools."github:caniko/pkl-lsp"."platforms.windows-x64"]
+checksum = "sha256:1a3e63b24ec6be4426c8fa5879e20005173e2ced5962de364711676283c155a9"
+checksum_source = "mise-versions"
+url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-0.2.3-x86_64-pc-windows-gnu.zip"
+url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975698"
+
 [[tools.hadolint]]
 version = "2.16.1"
 backend = "aqua:hadolint/hadolint"
