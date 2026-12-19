@@ -1,0 +1,33 @@
+<!doctype html>
+<canvas width="900" height="150"></canvas>
+
+<script>
+let stage = "start"
+async function check() {
+  stage = "import"
+  const { Timeline } = await import("/pkg/frontend_utils_wasm.js")
+  stage = "constructor"
+  const canvas = document.querySelector("canvas")
+  const timeline = new Timeline(canvas, {
+    palette: ["#00ff00", "#ffff00", "#ff0000", "#ff00ff"],
+    fontFamily: "sans-serif",
+    opacity: 0.7,
+    xIntervalMinutes: 60,
+    xOffsetMinutes: 53,
+    emphasisLabels: ["07:53", "15:53", "23:53"],
+  })
+  stage = "setData"
+  const response = await fetch("/timeline_data.bin")
+  if (!response.ok) throw new Error(response.statusText)
+  timeline.setData(new Uint8Array(await response.arrayBuffer()))
+  stage = "draw"
+  timeline.draw()
+  const ctx = canvas.getContext("2d")
+  const pixels = ctx.getImageData(0, 0, canvas.width, canvas.height).data
+  if (!pixels.some((value, i) => i % 4 === 3 && value > 0)) throw new Error("empty canvas")
+  stage = "passed"
+}
+check().catch((error) => stage += ": " + error).then(() => {
+  return fetch("/result", { method: "POST", body: stage })
+})
+</script>

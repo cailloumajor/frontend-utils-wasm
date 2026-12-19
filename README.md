@@ -30,3 +30,18 @@ const timeline = new Timeline(canvas, {
 });
 
 ```
+
+## Samsung QM55B compatibility
+
+Run `mise run compat:qm55b` on Linux x86_64 with curl, sha256sum and unzip installed.
+The task builds the package and downloads Chromium 85.0.4182.0 (revision 782078) into
+`target/qm55b`. It verifies the archive checksum before extraction.
+
+The generated ES module must import directly without polyfills or transpilation. The test
+constructs a Timeline, loads the integration MessagePack fixture with `setData`, calls `draw`
+and checks for at least one non-transparent canvas pixel. Failures report the stage reached.
+This checks the browser engine. Layout fidelity and Samsung firmware require separate tests.
+
+Run this opt-in check only with trusted code in an isolated environment. The browser is obsolete
+and the task disables its seccomp filter for compatibility with recent Linux kernels.
+The fixture server listens only on loopback.
