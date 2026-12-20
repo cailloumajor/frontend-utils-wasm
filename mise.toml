@@ -6,12 +6,12 @@ editorconfig-checker = "latest"
 "github:caniko/pkl-lsp" = "latest"
 hadolint = "latest"
 hk = "latest"
-jactionlint = "latest"
 pkl = "latest"
 rumdl = "latest"
 shellcheck = "latest"
 tombi = "latest"
 typos = "latest"
+arbitre = "latest"
 
 [tools.rust]
 version = "1.100.1"

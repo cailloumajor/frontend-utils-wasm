@@ -1,8 +1,9 @@
-amends "package://github.com/jdx/hk/releases/download/v2.8.0/hk@2.8.0#/Config.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Config.pkl"
 
-import "package://github.com/jdx/hk/releases/download/v2.8.0/hk@2.8.0#/Builtins.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Builtins.pkl"
 
 steps {
+  ["arbitre"] = Builtins.arbitre
   ["betterleaks"] = Builtins.betterleaks
   ["cargo-clippy"] = Builtins.cargo_clippy
   ["cargo-doc"] {
@@ -23,7 +24,6 @@ steps {
     exclude = "crates/xtask/templates/*"
   }
   ["editorconfig-checker"] = Builtins.editorconfig_checker
-  ["jactionlint"] = Builtins.jactionlint
   ["pkl"] = Builtins.pkl
   ["pkl-format"] = Builtins.pkl_format
   ["rumdl"] = Builtins.rumdl
