@@ -17,7 +17,7 @@
     "jsr:@std/path@^1.1.6": "1.1.6",
     "jsr:@std/streams@^1.2.0": "1.2.0",
     "npm:pixelmatch@8.0.0": "8.0.0",
-    "npm:puppeteer@26.2.0": "26.2.0"
+    "npm:puppeteer@26.3.0": "26.3.0"
   },
   "jsr": {
     "@matmen/imagescript@4.4.2": {
@@ -142,8 +142,8 @@
     "pngjs@7.0.0": {
       "integrity": "sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow=="
     },
-    "puppeteer-core@26.2.0": {
-      "integrity": "sha512-MZeTcd4GyhaKvARtB5evhyVeqnHiGa8Y5X5T98DBJvAA6T2iVr+vDkt5j0PdUi/5m9WZYTspmKbvSkp4jH9d9Q==",
+    "puppeteer-core@26.3.0": {
+      "integrity": "sha512-FUwJEAhsIpKZQ6OMI6TkoxLUqbBaxIb7wHgiZ4hmL5efv6IQY56NiIf7m3YWRvdoVn0KeTWXEGJQEnEreSo/ig==",
       "dependencies": [
         "@puppeteer/browsers",
         "chromium-bidi",
@@ -153,8 +153,8 @@
         "ws"
       ]
     },
-    "puppeteer@26.2.0": {
-      "integrity": "sha512-s5cAuGAVdCHwvEEnBnK4mlqLB+PJ1YJrNbjZt9Krq9fQTF8/jYy4VPpOH/pCxjm8OFnl3zcLQxwF/SmeoGEHjw==",
+    "puppeteer@26.3.0": {
+      "integrity": "sha512-iWNC3uTws+gbfsUpPvS2CYWCamdHxCDvGZwZPMLpHzF7a4EgfiY9wYJPmvCQ/pVv3tUw9lTuiHHWSd3vQvMVMw==",
       "dependencies": [
         "@puppeteer/browsers",
         "chromium-bidi",
@@ -232,7 +232,7 @@
       "jsr:@std/http@1.1.4",
       "jsr:@std/path@1.1.6",
       "npm:pixelmatch@8.0.0",
-      "npm:puppeteer@26.2.0"
+      "npm:puppeteer@26.3.0"
     ]
   }
 }
