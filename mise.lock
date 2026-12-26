@@ -176,50 +176,50 @@ url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/
 provenance = "cosign"
 
 [[tools.biome]]
-version = "2.6.11"
+version = "2.6.12"
 backend = "aqua:biomejs/biome"
 specifiers = ["latest"]
 
 [tools.biome."platforms.linux-arm64"]
-checksum = "sha256:d79702c12ec362865d8865a0ab4932797bb337bf3ab71377180bd7a174a0057e"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454253"
+checksum = "sha256:2fa8e850408874cdc01302f49d5951273be076521e4d5e0872ac8d455bf9c703"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-linux-arm64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685199"
 provenance = "github-attestations"
 
 [tools.biome."platforms.linux-arm64-musl"]
-checksum = "sha256:d79702c12ec362865d8865a0ab4932797bb337bf3ab71377180bd7a174a0057e"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454253"
+checksum = "sha256:2fa8e850408874cdc01302f49d5951273be076521e4d5e0872ac8d455bf9c703"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-linux-arm64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685199"
 provenance = "github-attestations"
 
 [tools.biome."platforms.linux-x64"]
-checksum = "sha256:c94c3ec02725db5bbeef2904990238f0321e8ba7c6a9f98b94f294719b0d3173"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454254"
+checksum = "sha256:d28f1c467655b1e1dd0a90e3459d6f954c50a9e9f463838042fd82ddb2dee400"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-linux-x64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685207"
 provenance = "github-attestations"
 
 [tools.biome."platforms.linux-x64-musl"]
-checksum = "sha256:c94c3ec02725db5bbeef2904990238f0321e8ba7c6a9f98b94f294719b0d3173"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454254"
+checksum = "sha256:d28f1c467655b1e1dd0a90e3459d6f954c50a9e9f463838042fd82ddb2dee400"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-linux-x64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685207"
 provenance = "github-attestations"
 
 [tools.biome."platforms.macos-arm64"]
-checksum = "sha256:d8242c51befc5685867cf6d103455e67a54a3de203f2287887806a95352f3f2b"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-arm64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454261"
+checksum = "sha256:5cbf5433d99a00f836d6082067acd1d39a973a12fb726617e4e28756ad0d93ff"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-darwin-arm64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685194"
 provenance = "github-attestations"
 
 [tools.biome."platforms.macos-x64"]
-checksum = "sha256:5f0719892639cbc60736db80f904a17dfbe678ac8828400c2aa6f568cae2f8ed"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-x64"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454255"
+checksum = "sha256:1212a6891e8437f231862df52036447e2e91315cfa2adc8e6f8905205bdd7c5d"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-darwin-x64"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685195"
 provenance = "github-attestations"
 
 [tools.biome."platforms.windows-x64"]
-checksum = "sha256:e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07"
-url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe"
-url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/870454257"
+checksum = "sha256:4079a3bdc2b0eac898ac626831b779bd8547236a10cbbbe2138a005b2e9f3ecd"
+url = "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.12/biome-win32-x64.exe"
+url_api = "https://api.github.com/repos/biomejs/biome/releases/assets/923685201"
 provenance = "github-attestations"
 
 [[tools.cocogitto]]
@@ -523,50 +523,50 @@ url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-windows-amd64.e
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409433"
 
 [[tools.rumdl]]
-version = "0.4.3"
+version = "0.4.4"
 backend = "aqua:rvben/rumdl"
 specifiers = ["latest"]
 
 [tools.rumdl."platforms.linux-arm64"]
-checksum = "sha256:e36c7b60619cffade798fffa6deb19178f7e47ea635348edef90c5c1ffa38515"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591471"
+checksum = "sha256:3da7d55102f93641d27953b262a2f8dd4a7b6b56101744d5cad55d0bf80cb9a9"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763903"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.linux-arm64-musl"]
-checksum = "sha256:117b1350cd8ca846ebf93160c88940acbbbc2e6d7d7b4b69d92ef1b275ed468c"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591474"
+checksum = "sha256:d7ac186cd48b5f7740c985f1106a4f1be761e852d273aa1d1bd2d6b29547b45a"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763899"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.linux-x64"]
-checksum = "sha256:324f025216ca806d52e7e72cd82651f6794a4c083d1908cd93457f13fbb8e756"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591463"
+checksum = "sha256:ca0b6e1508e57ff0dfb370ac6567e08a969a8e89354b31ab41bbf3554e68388e"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763908"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.linux-x64-musl"]
-checksum = "sha256:e414f025a8577a63c4b635ecce610a40a28f3de7dc6a378f6ee08af5ae321431"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591469"
+checksum = "sha256:790ee6380c6dc5488f66eb8bfdcf0148132641cd797db89f2b7ad75a950f88c0"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763906"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.macos-arm64"]
-checksum = "sha256:86e9f88c5790d9569b60808532c972774b19a7231435871f63a0bfefc8890fe6"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591473"
+checksum = "sha256:6ee1a1063538cc8d999634d050540ce52f9dc4b166fc667d140d5703bfd0ff92"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763905"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.macos-x64"]
-checksum = "sha256:27a943b7cf315b14e51465149217817dafb3d745b891779bba1ede5317396576"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591466"
+checksum = "sha256:56e8dadf905bc879b30fc38e6efe728409d7bb26b6170622dd9ffb75d0b5e202"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763896"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.windows-x64"]
-checksum = "sha256:065f8f8a1cbe8f08880c621bb4c96944ee393260e808fec836ff0e383b204057"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.3/rumdl-v0.4.3-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/912591465"
+checksum = "sha256:30eff563102c7d9012294ca371e7230ffba347dc3f61a389a6ddcee57b31e519"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763902"
 provenance = "github-attestations"
 
 [[tools.rust]]
@@ -627,50 +627,50 @@ url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellche
 url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569174"
 
 [[tools.tombi]]
-version = "1.12.1"
+version = "1.12.5"
 backend = "aqua:tombi-toml/tombi"
 specifiers = ["latest"]
 
 [tools.tombi."platforms.linux-arm64"]
-checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645841"
+checksum = "sha256:f87a646da094ee712a283faa6fc68d24044f976edbad83a5b195263107eac37a"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254077"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-arm64-musl"]
-checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645841"
+checksum = "sha256:f87a646da094ee712a283faa6fc68d24044f976edbad83a5b195263107eac37a"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254077"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645938"
+checksum = "sha256:231620e05e1fb5a7b44af9323098df4cf299b6ac427c965925613c55e22ee5f2"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254316"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64-musl"]
-checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645938"
+checksum = "sha256:231620e05e1fb5a7b44af9323098df4cf299b6ac427c965925613c55e22ee5f2"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254316"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-arm64"]
-checksum = "sha256:1ca8be7d5be04c18287559d5021056e85669e36d3e770e65eff5b1674bbbf21e"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645847"
+checksum = "sha256:ac90037b2e73327454549454d75c8afd43a10de2757a6b3af6f5a4c51210a109"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254073"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-x64"]
-checksum = "sha256:cc4bcc81229226cf8be9ced9125718211232799ff577563fb68b63f29c92fd29"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645850"
+checksum = "sha256:df94e38632caffb4ba38c210b0cdef986a7374eea71fb10ae74e3eedc887b756"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254076"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
-checksum = "sha256:0eb30c574f434a2037e7785d5a9de54574d5424bc9249826493003aa33a39d40"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645934"
+checksum = "sha256:5a267843649122a12e8ee9e9452a0c6d7d46456861e5979fe685b59cccd80e66"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254261"
 provenance = "github-attestations"
 
 [[tools.typos]]
