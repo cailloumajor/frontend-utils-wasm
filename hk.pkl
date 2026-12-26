@@ -40,7 +40,11 @@ exclude = List("CHANGELOG.md", "pkg/*")
 hooks {
   ["commit-msg"] {
     steps {
-      ["check-conventional-commit"] = Builtins.cocogitto_commit_msg
+      ["check-conventional-commit"] = (Builtins.cocogitto_commit_msg) {
+        check = (Builtins.cocogitto_commit_msg.check) {
+          command = "cog --quiet verify --ignore-merge-commits --file {{commit_msg_file}}"
+        }
+      }
     }
   }
 }
