@@ -392,50 +392,50 @@ url = "https://github.com/caniko/pkl-lsp/releases/download/0.2.3/pkl-lsp-server-
 url_api = "https://api.github.com/repos/caniko/pkl-lsp/releases/assets/737975698"
 
 [[tools.hadolint]]
-version = "2.18.0"
+version = "2.19.0"
 backend = "aqua:hadolint/hadolint"
 specifiers = ["latest"]
 
 [tools.hadolint."platforms.linux-arm64"]
-checksum = "sha256:61f3c19cecbc4f68966210e2af62add08648b7d321ef60e92f3710b8834cce3f"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-linux-arm64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624820"
+checksum = "sha256:368ae353a7d9f473ec00c641b0d4940de3ee81f51396b8b6aec1e13201b7d89d"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-linux-arm64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461197"
 provenance = "github-attestations"
 
 [tools.hadolint."platforms.linux-arm64-musl"]
-checksum = "sha256:61f3c19cecbc4f68966210e2af62add08648b7d321ef60e92f3710b8834cce3f"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-linux-arm64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624820"
+checksum = "sha256:368ae353a7d9f473ec00c641b0d4940de3ee81f51396b8b6aec1e13201b7d89d"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-linux-arm64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461197"
 provenance = "github-attestations"
 
 [tools.hadolint."platforms.linux-x64"]
-checksum = "sha256:5b4c1223c8490760ac79cc6993233a265c6f939ebd76c6abe86b4780b4753c68"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-linux-x86_64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624819"
+checksum = "sha256:be87c92c3ffa61ebaaa241784b133250fdc024f3c15c3b86a02137d967af599c"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-linux-x86_64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461193"
 provenance = "github-attestations"
 
 [tools.hadolint."platforms.linux-x64-musl"]
-checksum = "sha256:5b4c1223c8490760ac79cc6993233a265c6f939ebd76c6abe86b4780b4753c68"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-linux-x86_64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624819"
+checksum = "sha256:be87c92c3ffa61ebaaa241784b133250fdc024f3c15c3b86a02137d967af599c"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-linux-x86_64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461193"
 provenance = "github-attestations"
 
 [tools.hadolint."platforms.macos-arm64"]
-checksum = "sha256:0b79ded0a6621e0b5d2b03c793dfc7e3112ec6ec56e63505aa9ad16a5eb38bb1"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-macos-arm64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624824"
+checksum = "sha256:ff2d6447076b5105bf1f322513c4a8ba6becc77d260b0ec401b5d5e9b9d04209"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-macos-arm64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461185"
 provenance = "github-attestations"
 
 [tools.hadolint."platforms.macos-x64"]
-checksum = "sha256:0c7465c4b661bf40d195cd673b9746db4c4dddb74f259ff6856af86453d135e6"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-macos-x86_64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624826"
+checksum = "sha256:4a1a5e637075bb55fd237d8e8efe2c972df3c9a40b8ac2f9a67be35b9af7cb06"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-macos-x86_64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461200"
 provenance = "github-attestations"
 
 [tools.hadolint."platforms.windows-x64"]
-checksum = "sha256:c169a2c76124487714ccb27c52eef47399b88440cb2b4953053df7ebb114bff1"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-windows-x86_64.exe"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/955624823"
+checksum = "sha256:38473ffdb2a6b6407398b7855707607ab0ca80be3de9c2a057878c7c4a6c572e"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.19.0/hadolint-windows-x86_64.exe"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/966461199"
 provenance = "github-attestations"
 
 [[tools.hk]]
@@ -523,50 +523,50 @@ url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-windows-amd64.e
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409433"
 
 [[tools.rumdl]]
-version = "0.4.4"
+version = "0.4.5"
 backend = "aqua:rvben/rumdl"
 specifiers = ["latest"]
 
 [tools.rumdl."platforms.linux-arm64"]
-checksum = "sha256:3da7d55102f93641d27953b262a2f8dd4a7b6b56101744d5cad55d0bf80cb9a9"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763903"
+checksum = "sha256:b43172ec282dbdde1c63099bcd4f98dfa16f8d3f06c4e0b3e68b6a00b8196d59"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869588"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.linux-arm64-musl"]
-checksum = "sha256:d7ac186cd48b5f7740c985f1106a4f1be761e852d273aa1d1bd2d6b29547b45a"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763899"
+checksum = "sha256:c3343408caa76247b6d04e58e09456daa08d36d0dddfec4b871ee184b90bc60a"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869584"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.linux-x64"]
-checksum = "sha256:ca0b6e1508e57ff0dfb370ac6567e08a969a8e89354b31ab41bbf3554e68388e"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763908"
+checksum = "sha256:a1122005179e4b12838d07b0efeb567cd9e554efd584b32817213b151270a9bf"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869572"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.linux-x64-musl"]
-checksum = "sha256:790ee6380c6dc5488f66eb8bfdcf0148132641cd797db89f2b7ad75a950f88c0"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763906"
+checksum = "sha256:cd9ed81739ea8d076383b9d70a3e13a760dd6ff26332e00a4298416cf19e31cf"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869573"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.macos-arm64"]
-checksum = "sha256:6ee1a1063538cc8d999634d050540ce52f9dc4b166fc667d140d5703bfd0ff92"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763905"
+checksum = "sha256:6fa044a4852e8d7c0df8c157c81074e4c06fc60b6699faa0f13d3ba80ddd35c1"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869591"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.macos-x64"]
-checksum = "sha256:56e8dadf905bc879b30fc38e6efe728409d7bb26b6170622dd9ffb75d0b5e202"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763896"
+checksum = "sha256:2236bbe9fe64861071b4c7cd4700486946e81467768801150a810c7f039241ee"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869576"
 provenance = "github-attestations"
 
 [tools.rumdl."platforms.windows-x64"]
-checksum = "sha256:30eff563102c7d9012294ca371e7230ffba347dc3f61a389a6ddcee57b31e519"
-url = "https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/930763902"
+checksum = "sha256:52741f22863e95eca792b3253fe08a43cc317081e2e332c4142e2047344d9270"
+url = "https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/966869585"
 provenance = "github-attestations"
 
 [[tools.rust]]
@@ -627,50 +627,50 @@ url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellche
 url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569174"
 
 [[tools.tombi]]
-version = "1.12.10"
+version = "1.12.11"
 backend = "aqua:tombi-toml/tombi"
 specifiers = ["latest"]
 
 [tools.tombi."platforms.linux-arm64"]
-checksum = "sha256:a168fd635fc52626bd634f7b254e5af51f7847f16a0e21485e572a2433bad4a0"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006580"
+checksum = "sha256:2fa68baebde8f731a87d0e897cb8fc305945674855adb41275a6f42c190ef639"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102678"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-arm64-musl"]
-checksum = "sha256:a168fd635fc52626bd634f7b254e5af51f7847f16a0e21485e572a2433bad4a0"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006580"
+checksum = "sha256:2fa68baebde8f731a87d0e897cb8fc305945674855adb41275a6f42c190ef639"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102678"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:632201daaf811923bce6a8104da1f4a62fdf2e0a443b840904dc07a73cf39a64"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006775"
+checksum = "sha256:526c5f97d356a40d0d242b9c8c967065918f8a9d62a2a88285ca68052a51a2a3"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102808"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64-musl"]
-checksum = "sha256:632201daaf811923bce6a8104da1f4a62fdf2e0a443b840904dc07a73cf39a64"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006775"
+checksum = "sha256:526c5f97d356a40d0d242b9c8c967065918f8a9d62a2a88285ca68052a51a2a3"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102808"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-arm64"]
-checksum = "sha256:5eb6e8b18ecfb828964ec1ca51763f6039a760768bdbcc1c458b2b4efd3f183e"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006593"
+checksum = "sha256:c18679afac44e373d49ba75b9d1cff0878f4b615866809ca9441a4314d59b654"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102672"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-x64"]
-checksum = "sha256:87712b8335ecae97fddee2509ddcac3728b876a9292396cafbf8d84cd7883e39"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006589"
+checksum = "sha256:97cf0940c801c399e3419bae54c405037dac15c3d58f324e12c3796965fda986"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102677"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
-checksum = "sha256:bb4a3cbe0ea88ac465c20fcfe57ab8b7fb6f82cf7aa584bc74e2e1861083105d"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/958006664"
+checksum = "sha256:4b8efb030559909f8026e9b49877be899492ca8b067c9657e7470edb08dbbb4b"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/963102781"
 provenance = "github-attestations"
 
 [[tools.typos]]
