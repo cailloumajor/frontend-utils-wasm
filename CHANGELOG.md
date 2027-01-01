@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.0.13](https://github.com/cailloumajor/frontend-utils-wasm/compare/v6.0.12...v6.0.13) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency rust to v1.101.0 ([480a076](https://github.com/cailloumajor/frontend-utils-wasm/commit/480a07633ec37054dd27a045008ea0cfe93c7ab6))
+* **deps:** update rust-wasm-bindgen monorepo ([8fac0fa](https://github.com/cailloumajor/frontend-utils-wasm/commit/8fac0fa649eb6e6e446c5ebac42f160d4e1cc486))
+
 ## [6.0.12](https://github.com/cailloumajor/frontend-utils-wasm/compare/v6.0.11...v6.0.12) (2026-12-13)
 
 
