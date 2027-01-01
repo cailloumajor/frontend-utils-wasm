@@ -1,6 +1,6 @@
 {
   "name": "@cailloumajor/frontend-utils-wasm",
-  "version": "6.0.12",
+  "version": "6.0.13",
   "exports": "./pkg/frontend_utils_wasm.js",
   "exclude": [
     "crates/xtask/templates/",
