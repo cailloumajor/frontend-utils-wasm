@@ -1,7 +1,7 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@matmen/imagescript@4.5.1": "4.5.1",
+    "jsr:@matmen/imagescript@4.6.0": "4.6.0",
     "jsr:@std/assert@1.0.19": "1.0.19",
     "jsr:@std/cli@^1.0.32": "1.0.32",
     "jsr:@std/encoding@^1.0.11": "1.0.11",
@@ -20,8 +20,8 @@
     "npm:puppeteer@26.3.0": "26.3.0"
   },
   "jsr": {
-    "@matmen/imagescript@4.5.1": {
-      "integrity": "a911cce5116c48c2dba5166012346277c6ae393a91cce155229fde187ee59828"
+    "@matmen/imagescript@4.6.0": {
+      "integrity": "f6219c2753f9947fd7b9bdcb945ee91854c62222f47edec0d8efb27a55a52bf9"
     },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
@@ -227,7 +227,7 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@matmen/imagescript@4.5.1",
+      "jsr:@matmen/imagescript@4.6.0",
       "jsr:@std/assert@1.0.19",
       "jsr:@std/http@1.1.4",
       "jsr:@std/path@1.1.6",
